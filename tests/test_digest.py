@@ -10,5 +10,5 @@ def test_commit_digest_golden():
     data = json.loads(FIXTURE.read_text())
     assert (
         commit_digest(data)
-        == "sha256:ad6a3c6e525dbf83cbb420426e612fed8087ce9a6e0af3c423b18ea2933fc910"
+        == "sha256:b97dbb5dabec0f5a74b9c3bb936baa0548e3e4fe36b7672c7248956952656909"
     )

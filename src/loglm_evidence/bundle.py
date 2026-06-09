@@ -29,7 +29,6 @@ def build_bundle(
         "schema_version": 1,
         "session_id": session_id,
         "agent": agent,
-        "work_dir": str(work_dir.resolve()),
         "started_at": started_at,
         "ended_at": ended_at,
         "provenance": {
